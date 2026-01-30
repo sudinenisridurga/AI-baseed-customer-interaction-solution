@@ -1,0 +1,78 @@
+import java.util.Scanner;
+
+public class IronLadyAI {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("====================================");
+        System.out.println(" Welcome to IRON LADY AI ASSISTANT ");
+        System.out.println(" Empowering Women to Lead & Succeed ");
+        System.out.println("====================================\n");
+
+        // Collect user details
+        System.out.print("Enter your years of work experience: ");
+        int experience = sc.nextInt();
+        sc.nextLine();
+
+        System.out.print("What is your primary goal?\n");
+        System.out.println("1. Career Growth / Promotion");
+        System.out.println("2. Leadership Skills");
+        System.out.println("3. Board Membership / C-Suite Role");
+        System.out.println("4. Entrepreneurship");
+        System.out.print("Enter choice (1-4): ");
+        int goal = sc.nextInt();
+
+        System.out.println("\nAnalyzing your profile...\n");
+
+        // AI Recommendation Logic
+        if (experience < 5) {
+            System.out.println("🔍 Recommended Program:");
+            System.out.println("➡ Leadership Foundations Program");
+            System.out.println("✔ Build confidence, communication & leadership basics");
+        } 
+        else if (experience >= 5 && experience < 10) {
+
+            if (goal == 1 || goal == 2) {
+                System.out.println("🔍 Recommended Program:");
+                System.out.println("➡ Leadership Essentials Program");
+                System.out.println("✔ Designed for mid-career women aiming for growth & influence");
+            } else {
+                System.out.println("🔍 Recommended Program:");
+                System.out.println("➡ Business Strategy Masterclass");
+                System.out.println("✔ Learn strategic thinking & decision making");
+            }
+
+        } 
+        else {
+
+            if (goal == 3) {
+                System.out.println("🔍 Recommended Program:");
+                System.out.println("➡ 100 Board Members Program");
+                System.out.println("✔ Prepare for board-level & executive leadership roles");
+            } 
+            else if (goal == 4) {
+                System.out.println("🔍 Recommended Program:");
+                System.out.println("➡ Women Entrepreneurs Leadership Program");
+                System.out.println("✔ Scale business with leadership & negotiation skills");
+            } 
+            else {
+                System.out.println("🔍 Recommended Program:");
+                System.out.println("➡ C-Suite League (Master of Business Warfare)");
+                System.out.println("✔ Advanced leadership, power & influence training");
+            }
+        }
+
+        // Next steps
+        System.out.println("\n📌 Next Steps:");
+        System.out.println("1️⃣ Attend a free Iron Lady masterclass");
+        System.out.println("2️⃣ Speak with an Iron Lady career advisor");
+        System.out.println("3️⃣ Join the Iron Lady leadership community");
+
+        System.out.println("\n💬 Iron Lady AI: Remember — powerful women build powerful futures.");
+        System.out.println("Thank you for connecting with Iron Lady!");
+
+        sc.close();
+    }
+}
